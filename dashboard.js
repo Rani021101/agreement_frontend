@@ -92,26 +92,36 @@ async function loadRenewals() {
     data.forEach(item => {
 
         container.innerHTML += `
-            <div class="renewal-card">
+    <div
+        class="renewal-card clickable-card"
+        onclick="openAgreementDetails(${item.sr_no})">
 
-                <div>
+        <div>
 
-                    <strong>
-                        ${item.building_name}
-                    </strong>
+            <strong>
+                ${item.building_name}
+            </strong>
 
-                    <p>
-                        ${item.renewal_date}
-                    </p>
+            <p>📅 ${item.renewal_date}</p>
 
-                </div>
+            <small>
+                Status: ${item.status}
+            </small>
 
-            </div>
-        `;
+        </div>
+
+        <div class="arrow">›</div>
+
+    </div>
+`;
     });
 }
 
+function openAgreementDetails(sr_no){
 
+    window.location.href =
+        `agreement_details.html?id=${sr_no}`;
+}
 
 async function loadActivities(){
 

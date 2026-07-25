@@ -300,7 +300,7 @@ async function openStatsModal(){
     const data =
         await response.json();
 
-    console.log("Stats Modal Data:", data);
+    // console.log("Stats Modal Data:", data);
 
     openModal(
         "📊 Statistics",
