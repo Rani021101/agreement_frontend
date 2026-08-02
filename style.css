@@ -83,12 +83,9 @@ body{
 
 .form-group input{
     width:100%;
-
     padding:14px;
-
     border:1px solid #d1d5db;
     border-radius:8px;
-
     font-size:15px;
 }
 
@@ -99,18 +96,13 @@ body{
 
 button{
     width:100%;
-
     padding:14px;
-
     border:none;
     border-radius:8px;
-
     background:#2563eb;
     color:white;
-
     font-size:16px;
     font-weight:bold;
-
     cursor:pointer;
 }
 
@@ -159,14 +151,10 @@ button:hover{
 }
 
 .form-container button{
-
     width:100%;
     padding:14px;
-
     border:none;
-
     background:#2563eb;
     color:white;
-
     border-radius:8px;
 }

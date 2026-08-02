@@ -68,6 +68,8 @@ function renderAgreements(agreements) {
 
             <p>Agent: ${item.agent_name || "-"}</p>
 
+            <p>Renewal Date: ${item.renewal_date || "-"}</p>
+
             <button
                 class="view-btn"
                 onclick="viewAgreement(${item.sr_no})">
