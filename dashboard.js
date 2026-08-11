@@ -39,6 +39,8 @@ async function loadDashboardStats() {
 
     document.getElementById("registeredCount")
         .innerText = data.registered;
+    document.getElementById("notRegisteredCount")
+        .innerText = data.not_registered;
 
     document.getElementById("cancelledCount")
         .innerText = data.cancelled;
