@@ -39,13 +39,39 @@ async function loadDashboardStats() {
 
     document.getElementById("registeredCount")
         .innerText = data.registered;
+    
     document.getElementById("notRegisteredCount")
         .innerText = data.not_registered;
 
     document.getElementById("cancelledCount")
         .innerText = data.cancelled;
+
     document.getElementById("renewalCount")
         .innerText = data.renewals;
+    
+    document.getElementById("totalRevenue").innerText =
+        `₹${data.total_revenue.toLocaleString()}`;
+
+    document.getElementById("receivedAmount").innerText =
+        `₹${data.received_amount.toLocaleString()}`;
+
+    document.getElementById("pendingAmount").innerText =
+        `₹${data.pending_amount.toLocaleString()}`;
+
+    document.getElementById(
+        "monthlyRevenue"
+    ).innerText =
+        `₹${Number(data.monthly_total).toLocaleString()}`;
+
+    document.getElementById(
+        "monthlyReceived"
+    ).innerText =
+        `₹${Number(data.monthly_received).toLocaleString()}`;
+
+    document.getElementById(
+        "monthlyPending"
+    ).innerText =
+        `₹${Number(data.monthly_pending).toLocaleString()}`;
 }
 
 
