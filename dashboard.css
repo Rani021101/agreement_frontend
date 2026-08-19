@@ -423,6 +423,14 @@ body{
     padding:15px;
     text-align:center;
     box-shadow:0 2px 8px rgba(0,0,0,0.08);
+
+     cursor:pointer;
+    transition:0.3s;
+}
+
+.payment-card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
 }
 
 .payment-card h4{
@@ -455,6 +463,14 @@ body{
     padding:16px;
     box-shadow:0 2px 10px rgba(0,0,0,0.08);
     text-align:center;
+
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.monthly-card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
 }
 
 .monthly-card h4{

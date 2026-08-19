@@ -15,6 +15,9 @@ const params =
 const statusFilter =
     params.get("status");
 
+const paymentFilter =
+    params.get("payment_status");
+
 let allAgreements = [];
 
 function renderAgreements(agreements) {
@@ -86,17 +89,36 @@ function renderAgreements(agreements) {
 
 async function loadAgreements() {
 
-    const response =
-        await fetch(
-            `${CONFIG.BASE_URL}/display_agreements`,
+    // const response =
+    //     await fetch(
+    //         `${CONFIG.BASE_URL}/display_agreements`,
          
-            {
-                headers: {
-                    "Authorization":
-                        `Bearer ${token}`
+    //         {
+    //             headers: {
+    //                 "Authorization":
+    //                     `Bearer ${token}`
+    //             }
+    //         }
+    //     );
+    let apiUrl =
+            `${CONFIG.BASE_URL}/display_agreements`;
+
+        if (paymentFilter) {
+
+            apiUrl +=
+                `?payment_status=${paymentFilter}`;
+        }
+
+        const response =
+            await fetch(
+                apiUrl,
+                {
+                    headers: {
+                        "Authorization":
+                            `Bearer ${token}`
+                    }
                 }
-            }
-        );
+            );
 
     if (response.status === 401) {
 

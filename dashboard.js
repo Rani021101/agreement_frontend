@@ -271,3 +271,15 @@ function openRenewals(){
     window.location.href =
         "agreements.html?status=renewal";
 }
+
+function openPendingPayments(){
+
+    window.location.href =
+        "agreements.html?payment_status=pending";
+}
+
+function openMonthlyPendingPayments(){
+
+    window.location.href =
+        "agreements.html?payment_status=monthly_pending";
+}
