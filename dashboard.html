@@ -172,14 +172,13 @@
 
         <!-- Renewals -->
 
-        <section class="section"
-        id="renewalSection">
+        <section class="section" id="renewalSection">
 
-            <h3>Upcoming Renewals</h3>
-             <div id="renewalList"></div>
+    <h3>Upcoming Renewals</h3>
 
-            <div class="renewal-card">
-        </section>
+    <div id="renewalList"></div>
+
+</section>
 
     </main>
 
@@ -218,94 +217,8 @@
             .innerText = username;
 
     </script>
-<script>
 
-async function loadDashboard(){
 
-    const response =
-        await fetch(
-            `${CONFIG.BASE_URL}/dashboard_stats`,
-        );
-
-    const data =
-        await response.json();
-
-    document.getElementById(
-        "totalAgreements"
-    ).innerText = data.total;
-
-    document.getElementById(
-        "pendingCount"
-    ).innerText = data.pending;
-
-    document.getElementById(
-        "registeredCount"
-    ).innerText = data.registered;
-
-    document.getElementById(
-        "cancelledCount"
-    ).innerText = data.cancelled;
-
-    document.getElementById(
-        "renewalCount"
-    ).innerText = data.renewals;
-}
-
-loadDashboard();
-
-</script>
-
-<script>
-
-async function loadRenewals() {
-
-    const response =
-        await fetch(
-            `${CONFIG.BASE_URL}/upcoming_renewals`,
-            
-        );
-
-    const data =
-        await response.json();
-
-    const container =
-        document.getElementById(
-            "renewalList"
-        );
-
-    container.innerHTML = "";
-
-    if(data.length === 0){
-
-        container.innerHTML =
-            "<p>No upcoming renewals</p>";
-
-        return;
-    }
-
-    data.forEach(item => {
-
-        container.innerHTML += `
-            <div class="renewal-card">
-
-                <div>
-                    <strong>
-                        ${item.building_name}
-                    </strong>
-
-                    <p>
-                        ${item.renewal_date}
-                    </p>
-                </div>
-
-            </div>
-        `;
-    });
-}
-
-loadRenewals();
-
-</script>
 <script src="config.js"></script>
 <script src="dashboard.js"></script>
 <script>

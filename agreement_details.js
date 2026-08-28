@@ -143,9 +143,33 @@ async function loadDetails() {
         </div>
 
         <div class="info-row">
-            <span>Renewal</span>
-            <strong>${data.renewal_date || "-"}</strong>
-        </div>
+    <span>Renewal Date</span>
+    <strong>${data.renewal_date || "-"}</strong>
+</div>
+
+<div class="info-row">
+    <span>Renewal Status</span>
+
+    <select
+         class="status-select ${data.renewal_status?.toLowerCase().replaceAll(' ', '-') || 'pending'}"
+        onchange="updateRenewalStatus(${data.sr_no}, this.value)"
+    >
+        <option value="Pending"
+            ${data.renewal_status === "Pending" ? "selected" : ""}>
+            🟡 Pending
+        </option>
+
+        <option value="Renewed"
+            ${data.renewal_status === "Renewed" ? "selected" : ""}>
+            🟢 Renewed
+        </option>
+
+        <option value="Not Renewed"
+            ${data.renewal_status === "Not Renewed" ? "selected" : ""}>
+            🔴 Not Renewed
+        </option>
+    </select>
+</div>
 
     </div>
 
@@ -228,5 +252,46 @@ function deleteAgreement() {
     });
 }
 
+async function updateRenewalStatus(srNo, status) {
 
+    try {
 
+        const response = await fetch(
+            `${CONFIG.BASE_URL}/update_renewal_status/${srNo}`,
+            {
+                method: "PUT",
+
+                headers: {
+                    "Content-Type": "application/json",
+                    "Authorization": `Bearer ${token}`
+                },
+
+                body: JSON.stringify({
+                    renewal_status: status
+                })
+            }
+        );
+
+        if (response.status === 401) {
+
+            localStorage.clear();
+            window.location.href = "login.html";
+            return;
+        }
+
+        if (!response.ok) {
+            throw new Error("Failed to update renewal status");
+        }
+
+        // alert("Renewal status updated successfully");
+
+    } catch (error) {
+
+        console.error(error);
+
+        alert("Failed to update renewal status");
+
+        // Reload original value if update failed
+        loadDetails();
+    }
+}
