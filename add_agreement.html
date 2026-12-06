@@ -77,22 +77,54 @@
 
             <h3>📞 Contact Information</h3>
             <br>
-             <input
-                type="text"
-                id="owner_name"
-                placeholder="Owner Name">
-            <input
-                type="text"
-                id="owner_contact"
-                placeholder="Owner Contact">
-            <input
-                type="text"
-                id="tenant_name"
-                placeholder="Tenant Name">
-            <input
-                type="text"
-                id="tenant_no"
-                placeholder="Tenant Number">
+             
+<!-- OWNER DETAILS -->
+<div class="contact-section">
+    <div class="contact-heading">
+        <h3>Owner Details</h3>
+        <button type="button" class="add-contact-btn"
+                onclick="addContact('owner')">
+            + Add Owner
+        </button>
+    </div>
+
+    <div id="ownersContainer">
+        <div class="contact-row">
+            <span class="contact-number">1.</span>
+            <input type="text" name="owner_name[]"
+                   placeholder="Owner Name" required>
+            <input type="tel" name="owner_contact[]"
+                   placeholder="Owner Contact" required>
+            <button type="button" class="remove-contact"
+                    onclick="removeContact(this)">×</button>
+        </div>
+    </div>
+</div>
+
+           
+<!-- TENANT DETAILS -->
+<div class="contact-section">
+    <div class="contact-heading">
+        <h3>Tenant Details</h3>
+        <button type="button" class="add-contact-btn"
+                onclick="addContact('tenant')">
+            + Add Tenant
+        </button>
+    </div>
+
+    <div id="tenantsContainer">
+        <div class="contact-row">
+            <span class="contact-number">1.</span>
+            <input type="text" name="tenant_name[]"
+                   placeholder="Tenant Name" required>
+            <input type="tel" name="tenant_contact[]"
+                   placeholder="Tenant Contact" required>
+            <button type="button" class="remove-contact"
+                    onclick="removeContact(this)">×</button>
+        </div>
+    </div>
+</div>
+
 
         </div>
 

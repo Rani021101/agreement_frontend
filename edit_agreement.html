@@ -34,12 +34,11 @@
 
         <!-- Property -->
 
-        <div class="card">
-
-            <div class="card">
+        
+<!-- Property Information -->
+<div class="card">
 
     <div class="card-header">
-
         <h3>🏢 Property Information</h3>
 
         <button
@@ -48,25 +47,26 @@
             onclick="window.location.href='agreements.html'">
             ✕
         </button>
-
     </div>
-            <input
-                type="text"
-                id="building_name"
-                placeholder="Building Name"
-                required>
 
-            <input
-                type="text"
-                id="token_no"
-                placeholder="Token Number">
+    <input
+        type="text"
+        id="building_name"
+        placeholder="Building Name"
+        required>
 
-            <input
-                type="text"
-                id="agent_name"
-                placeholder="Agent Name">
+    <input
+        type="text"
+        id="token_no"
+        placeholder="Token Number">
 
-        </div>
+    <input
+        type="text"
+        id="agent_name"
+        placeholder="Agent Name">
+
+</div>
+
 
         <!-- Payment -->
 
@@ -88,30 +88,92 @@
 
         <!-- Contact -->
 
-        <div class="card">
+        
+<!-- Owner Details -->
+<div class="card contact-section">
 
-            <h3>📞 Contact Information</h3>
+    <div class="contact-heading">
+        <h3>📞 Owner Details</h3>
+
+        <button
+            type="button"
+            class="add-contact-btn"
+            onclick="addContact('owner')">
+            + Add Owner
+        </button>
+    </div>
+
+    <div id="ownersContainer">
+
+        <div class="contact-row">
+            <span class="contact-number">1.</span>
+
             <input
                 type="text"
-                id="owner_name"
-                placeholder="Owner Name">
+                name="owner_name[]"
+                placeholder="Owner Name"
+                required>
 
             <input
-                type="text"
-                id="owner_contact"
-                placeholder="Owner Contact">
+                type="tel"
+                name="owner_contact[]"
+                placeholder="Owner Contact"
+                required>
 
-            <input
-                type="text"
-                id="tenant_name"
-                placeholder="Tenant Name">
-
-            <input
-                type="text"
-                id="tenant_no"
-                placeholder="Tenant Number">
-
+            <button
+                type="button"
+                class="remove-contact"
+                onclick="removeContact(this)">
+                ×
+            </button>
         </div>
+
+    </div>
+</div>
+
+
+<!-- Tenant Details -->
+<div class="card contact-section">
+
+    <div class="contact-heading">
+        <h3>👤 Tenant Details</h3>
+
+        <button
+            type="button"
+            class="add-contact-btn"
+            onclick="addContact('tenant')">
+            + Add Tenant
+        </button>
+    </div>
+
+    <div id="tenantsContainer">
+
+        <div class="contact-row">
+            <span class="contact-number">1.</span>
+
+            <input
+                type="text"
+                name="tenant_name[]"
+                placeholder="Tenant Name"
+                required>
+
+            <input
+                type="tel"
+                name="tenant_contact[]"
+                placeholder="Tenant Contact"
+                required>
+
+            <button
+                type="button"
+                class="remove-contact"
+                onclick="removeContact(this)">
+                ×
+            </button>
+        </div>
+
+    </div>
+</div>
+
 
         <!-- Status -->
 
