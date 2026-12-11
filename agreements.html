@@ -1,93 +1,125 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Agreements</title>
 
+    <link rel="stylesheet" href="dashboard.css">
     <link rel="stylesheet" href="agreements.css">
 </head>
- 
+
 <body>
 
-    <header class="header">
+    <!-- HEADER -->
+   <header class="header">
 
-        <button onclick="history.back()">
-            ←
-        </button>
+    <button onclick="history.back()" aria-label="Go back">←</button>
 
+    <div class="header-title">
         <h2>Agreements</h2>
+    </div>
 
-    </header>
+</header>
 
-    <div class="container">
 
-        <input
-            id="searchBox"
-            type="text"
-            placeholder="Search by Building / Token"
-            class="search-box">
+    <!-- MAIN CONTENT -->
+    <main class="container">
 
-        <div id="agreementList">
+        <!-- SEARCH SECTION -->
+        <div class="agreement-search-section">
+
+            <div class="search-heading">
+                <h3>All Agreements</h3>
+                <p>Search and manage your records</p>
+            </div>
+
+            <div class="search-wrapper">
+                <span class="search-icon">🔍</span>
+                
+                <input
+                    id="searchBox"
+                    type="text"
+                    placeholder="Search by building or token..."
+                    class="search-box">
+            </div>
 
         </div>
 
-       
 
-    </div>
-<div id="deleteModal" class="modal">
+        <!-- AGREEMENT LIST -->
+        <div id="agreementList"></div>
 
-    <div class="modal-content">
+    </main>
 
-        <h3>Delete Agreement</h3>
 
-        <p>
-            Are you sure you want to delete this agreement?
-        </p>
-
-        <div class="modal-buttons">
-
-            <button
-                class="cancel-btn"
-                onclick="closeDeleteModal()">
-                Cancel
-            </button>
-
-            <button
-                class="confirm-delete-btn"
-                onclick="confirmDelete()">
-                Delete
-            </button>
-
-        </div>
-
-    </div>
-
-</div>
-
-<div id="messageBox" class="message-box"></div>
-<script src="config.js"></script>
-<script src="agreements.js"></script>
-<script src="dashboard.js"></script>
-</body>
-
+    <!-- FLOATING ADD BUTTON -->
     <button
         class="floating-btn"
-        onclick="location.href='add_agreement.html'">
-
+        onclick="location.href='add_agreement.html'"
+        aria-label="Add new agreement">
         +
-
     </button>
-<nav class="bottom-nav">
 
-        <a href="dashboard.html" id="nav-home">🏠</a>
-        <a href="agreements.html" id="nav-agreements">📋</a>
-        <!-- <a href="#" onclick="goToRenewals()"> 🔔 </a> -->
-        <a href="profile.html" id="nav-profile"> 👤 </a>
+
+    <!-- DELETE MODAL -->
+    <div id="deleteModal" class="modal">
+
+        <div class="modal-content">
+
+            <div class="delete-icon">🗑️</div>
+
+            <h3>Delete Agreement</h3>
+
+            <p>
+                Are you sure you want to delete this agreement?
+            </p>
+
+            <div class="modal-buttons">
+
+                <button
+                    class="cancel-btn"
+                    onclick="closeDeleteModal()">
+                    Cancel
+                </button>
+
+                <button
+                    class="confirm-delete-btn"
+                    onclick="confirmDelete()">
+                    Delete
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- MESSAGE BOX -->
+    <div id="messageBox" class="message-box"></div>
+
+
+    <!-- BOTTOM NAVIGATION -->
+    <nav class="bottom-nav">
+
+        <a href="dashboard.html" id="nav-home" aria-label="Home">🏠</a>
+
+        <a href="agreements.html" id="nav-agreements"
+           class="active" aria-label="Agreements">📋</a>
+
+        <a href="profile.html" id="nav-profile" aria-label="Profile">👤</a>
 
     </nav>
 
-    </nav></html>
+
+    <!-- SCRIPTS -->
+    <script src="config.js"></script>
+    <script src="agreements.js"></script>
+    <script src="dashboard.js"></script>
+
+</body>
+</html>

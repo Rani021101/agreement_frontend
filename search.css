@@ -30,6 +30,7 @@ body{
 
 .container{
     padding:15px;
+    padding-top: 35px;
 }
 
 .search-box{
@@ -176,4 +177,48 @@ body{
 
 body{
     padding-bottom: 80px;
+}
+
+/* TOP HEADER */
+
+body .header {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    gap: 12px !important;
+
+    padding: 15px 20px;
+    background: #2563eb;
+    color: white;
+
+    text-align: left !important;
+}
+
+body .header h2 {
+    margin: 0 !important;
+    padding: 0 !important;
+
+    color: white;
+    font-size: 24px;
+    line-height: 1.2;
+    text-align: left !important;
+}
+
+body .header button {
+    width: auto !important;
+    height: auto !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    border: none !important;
+    background: transparent !important;
+
+    color: white;
+    font-size: 29px;
+    line-height: 1;
+
+    flex-shrink: 0;
 }

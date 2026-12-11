@@ -1,0 +1,442 @@
+
+/* ---------- POPUP COMMON ---------- */
+
+#modalBody {
+    padding: 20px;
+}
+
+.popup-empty {
+    text-align: center;
+    padding: 30px 15px;
+    color: #64748b;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+}
+
+.popup-empty span {
+    font-size: 28px;
+}
+
+.popup-empty p {
+    margin: 8px 0 0;
+    font-size: 14px;
+}
+
+.popup-section-note {
+    color: #64748b;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+/* ---------- USER INFORMATION ---------- */
+
+.popup-profile {
+    text-align: center;
+    padding: 8px 0 20px;
+}
+
+.popup-avatar {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 10px;
+    display: grid;
+    place-items: center;
+    background: #eaf1ff;
+    border-radius: 50%;
+    font-size: 29px;
+}
+
+.popup-profile h3 {
+    margin: 5px 0;
+    color: #1e293b;
+    font-size: 19px;
+}
+
+.popup-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #15803d;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    background: #22c55e;
+    border-radius: 50%;
+}
+
+.popup-info-list {
+    display: grid;
+    gap: 10px;
+}
+
+.popup-info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 14px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.popup-info-item span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.popup-info-item strong {
+    color: #1e293b;
+    font-size: 13px;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.active-text {
+    color: #16a34a !important;
+}
+
+/* ---------- STATISTICS ---------- */
+
+.popup-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.popup-stat-card {
+    min-width: 0;
+    padding: 16px 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.popup-stat-icon {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+.popup-stat-card strong {
+    display: block;
+    color: #1e293b;
+    font-size: 25px;
+    line-height: 1.2;
+}
+
+.popup-stat-card span {
+    display: block;
+    margin-top: 5px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.stat-blue .popup-stat-icon {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.stat-orange .popup-stat-icon {
+    background: #ffedd5;
+    color: #ea580c;
+}
+
+.stat-green .popup-stat-icon {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.stat-red .popup-stat-icon {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.stat-purple .popup-stat-icon {
+    background: #f3e8ff;
+    color: #9333ea;
+}
+
+/* ---------- RENEWAL CARDS ---------- */
+
+.popup-renewal-list {
+    display: grid;
+    gap: 10px;
+}
+
+.renewal-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    margin-bottom: 0;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 11px;
+    transition: background .2s, border-color .2s;
+}
+
+.renewal-card:hover {
+    background: #f8faff;
+    border-color: #bfdbfe;
+}
+
+.renewal-card-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: #eff6ff;
+    border-radius: 10px;
+    font-size: 19px;
+}
+
+.renewal-card-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.renewal-card-content strong {
+    display: block;
+    color: #1e293b;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.renewal-card-content p {
+    margin: 4px 0;
+    color: #2563eb;
+    font-size: 12px;
+}
+
+.renewal-card-content small {
+    color: #64748b;
+    font-size: 11px;
+}
+
+.clickable-card {
+    cursor: pointer;
+}
+
+.arrow {
+    color: #94a3b8;
+    font-size: 25px;
+}
+
+/* ---------- ACTIVITY TIMELINE ---------- */
+
+.popup-timeline {
+    display: grid;
+    gap: 0;
+}
+
+.popup-timeline-item {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.popup-timeline-item:last-child {
+    border-bottom: none;
+}
+
+.activity-icon {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.activity-add {
+    color: #15803d;
+    background: #dcfce7;
+}
+
+.activity-edit {
+    color: #b45309;
+    background: #fef3c7;
+}
+
+.activity-delete {
+    color: #dc2626;
+    background: #fee2e2;
+}
+
+.activity-default {
+    color: #475569;
+    background: #e2e8f0;
+}
+
+.activity-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.activity-description {
+    color: #334155;
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.activity-content small {
+    display: block;
+    margin-top: 5px;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+/* ---------- EXPORT REPORTS ---------- */
+
+.popup-report-intro {
+    text-align: center;
+    padding: 5px 0 20px;
+}
+
+.popup-report-icon {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 10px;
+    display: grid;
+    place-items: center;
+    background: #eff6ff;
+    border-radius: 15px;
+    font-size: 25px;
+}
+
+.popup-report-intro h3 {
+    margin: 5px 0;
+    color: #1e293b;
+    font-size: 17px;
+}
+
+.popup-report-intro p {
+    margin: 5px 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.popup-report-list {
+    display: grid;
+    gap: 12px;
+}
+
+.popup-export-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    text-align: left;
+    color: #1e293b;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 11px;
+    cursor: pointer;
+}
+
+.popup-export-btn:hover {
+    background: #f8faff;
+    border-color: #93c5fd;
+}
+
+.popup-export-btn > span:first-child {
+    font-size: 23px;
+}
+
+.popup-export-btn > span:nth-child(2) {
+    flex: 1;
+}
+
+.popup-export-btn strong,
+.popup-export-btn small {
+    display: block;
+}
+
+.popup-export-btn strong {
+    font-size: 13px;
+}
+
+.popup-export-btn small {
+    margin-top: 4px;
+    color: #64748b;
+    font-size: 11px;
+}
+
+/* ---------- SMALL SCREENS ---------- */
+
+@media (max-width: 420px) {
+    #modalBody {
+        padding: 14px;
+    }
+
+    .popup-stats-grid {
+        gap: 8px;
+    }
+
+    .popup-stat-card {
+        padding: 13px 10px;
+    }
+
+    .popup-info-item {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .popup-info-item strong {
+        text-align: left;
+    }
+}
+
+.modal {
+    overflow-y: auto;
+    padding: 15px;
+}
+
+.modal-content {
+    width: 100%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+    margin: 8vh auto 20px;
+
+}
+body .header h2 {
+    font-size: 28px;
+}
+@media (max-width: 480px) {
+    .modal {
+        padding: 10px;
+    }
+
+    .modal-content {
+        width: 100%;
+        max-height: 90vh;
+        margin: 8vh auto 20px;
+        border-radius: 14px;
+    margin: 12vh auto 20px;
+
+    }
+}
+
+.modal-content {
+    margin: 18vh auto 20px;
+}

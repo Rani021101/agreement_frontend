@@ -23,6 +23,7 @@ body{
 
 .container{
     padding:15px;
+    padding-top: 35px;
 }
 
 .card{
@@ -372,4 +373,74 @@ body{
         align-items: flex-start;
         gap: 3px;
     }
+}
+
+
+/* TOP HEADER */
+/* TOP HEADER */
+
+body .header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+
+    background: #2563eb;
+    color: white;
+
+    padding: 15px 20px;
+    border-radius: 0 0 18px 18px;
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    gap: 12px !important;
+
+    text-align: left !important;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+body .header h2 {
+    margin: 0 !important;
+    padding: 0 !important;
+    color: white;
+    font-size: 28px;
+    /* nav text */
+    line-height: 1.2;
+    text-align: left !important;
+
+}
+
+body .header button {
+    background: transparent !important;
+    border: none !important;
+    color: white;
+
+    width: auto !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+
+    font-size: 29px;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+body {
+    padding-bottom: 90px;
+}
+
+.container {
+    padding-bottom: 20px;
+}
+
+.payment-card h3.received {
+    border: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+    text-decoration: none !important;
 }
